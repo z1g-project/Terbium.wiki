@@ -6,8 +6,8 @@ This wiki will showcase all of the features of Terbium's `window manager`
 
 Before we start here is a good example of how an app is called
 
-new WIN("(link)[https://google.com]", "(icon)[https://google.com/favicon.ico]", "(title)[Google]", "(os)[false]", "(fullscreen)[false]", "(width)[500]", "(height)[500]")
-Fields
+`new WIN("(link)[https://google.com]", "(icon)[https://google.com/favicon.ico]", "(title)[Google]", "(os)[false]", "(fullscreen)[false]", "(width)[500]", "(height)[500]")`
+
 **NOTE: If the field is never indicated or the value is empty it be set as undefined, if the fields are truly not needed then it is advised they be set .**
 
 # Link
